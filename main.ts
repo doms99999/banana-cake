@@ -1,15 +1,15 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = `FIVE-POUND BANANA CAKE
-1lb/454g each: flour, butter, sugar (½ white ½ brown), eggs (8–9), very ripe bananas, peeled (~4); +2tsp baking powder, 1tsp salt, 2tsp vanilla, 1tsp cinnamon. Butter+eggs out 1h ahead.
-1. Oven 350°F/175°C; line two 9×5in loaf pans, paper handles.
-2. Beat butter+sugars 3–4min, pale+fluffy; beat in eggs one by one + vanilla.
-3. Mash bananas coarsely, lumps left; fold flour, baking powder, salt, cinnamon in 3 goes, alternating banana; stop at no streaks.
-4. Split into pans. Bake 55–65min: done: skewer shows moist crumbs, top springs back, centre 200–205°F/93–96°C.
-5. Cool 15min, lift out, slice warm: golden crust, plush caramel crumb, deep banana perfume.
-Variations: (1) fold in 150g toasted walnuts + 100g dark chocolate; (2) cinnamon-sugar swirl + maple glaze.
-Tips: Moist—brown sugar holds moisture; pull at moist crumbs (clean=dry). Rise—creamed butter+room-temp eggs trap air; oven shut 40min. Banana—black, coarse-mashed bananas + salt + vanilla make it sing.
+const entry = `ONE POUND, PERFECT BANANA CAKE
+454g (1lb) each: flour, butter, sugar (½ white ½ brown), eggs (8-9), peeled very ripe bananas (~4). +9g baking powder, 6g salt, 3g cinnamon, 2tsp vanilla. Butter+eggs out 1h.
+1. Oven 175C/350F. Line two 9x5in loaf pans, paper handles.
+2. Beat butter+sugars 3-4min, pale+fluffy. Eggs in one by one+vanilla.
+3. Mash bananas, pea-size lumps left. Fold flour mix+banana in turns: flour-banana-flour-banana-flour; stop: no streaks.
+4. Pans ⅔ full. Bake 55-65min: top springs back, skewer: moist crumbs, not wet batter; centre 93-96C/200-205F. Foil-tent if browning fast.
+5. Cool 15min, lift out, rest 1h, slice: crackled amber top, tender toffee crumb, banana perfume.
+Variations: (1) Brown butter, cool 10min, +120g toasted walnuts. (2) Swirl 40g cocoa+60g sugar+2tbsp milk through half: marble.
+Tips: Moist-brown sugar holds water; pull at moist crumbs (clean=dry). Rise-creaming+warm eggs trap air; oven shut 40min. Banana-black bananas, coarse mash+salt+vanilla.
 `;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
